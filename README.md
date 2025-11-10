@@ -5,3 +5,4 @@ Das ist unsere erste Übung mit Git und Github
 Neue Veränderungen
 
 ### Abschlussbemerkung
+Jetzt ist Pause!
